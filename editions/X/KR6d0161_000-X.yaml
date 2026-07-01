@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0161/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 註法華本迹十不二門
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X56/X56n0927.xml
+    old_id: X56n0927
+hash: sha256:921f2413f73fe022652259091ede07565fa073564a3e368995a7e54a716e6bf6

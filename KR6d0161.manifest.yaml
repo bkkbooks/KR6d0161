@@ -1,0 +1,62 @@
+canonical_identifier: bkk:krp/KR6d0161/v1
+canonical_location: https://kanripo.org/bkk/KR6d0161/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 註法華本迹十不二門
+  identifiers:
+    alt_id:
+    - X56n0927
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X56/X56n0927.xml
+    old_id: X56n0927
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0161_000.yaml, hash: 'sha256:921f2413f73fe022652259091ede07565fa073564a3e368995a7e54a716e6bf6'}
+  - {seq: 1, filename: KR6d0161_001.yaml, hash: 'sha256:56f5cc214e7d4103824aabbdba01d05a73734ba8f782df381ece326bfd57c5a9'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6d0161_001.markers.yaml, hash: 'sha256:293d15ecb3822f1da0d01ee60e292500fb57e9b4745d89c317d2442240fc0633'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0161_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 16193
+  label: 註法華本迹十不二門并序
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0161_X_001-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0161_X_001-mulu-2
+    span:
+    - body
+    - 717
+    - 717
+  label: 十不二門註
+  type: mulu
+  level: 1
+hash: sha256:ed74615cdb48cb63effd89b0f0296cacb31042bed2090d96c9b36b43042dcf12
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
